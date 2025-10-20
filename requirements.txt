@@ -1,0 +1,8 @@
+torch
+segmentation-models-pytorch
+albumentations
+numpy
+Pillow
+gradio
+huggingface_hub
+opencv-python-headless
